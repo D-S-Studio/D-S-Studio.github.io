@@ -1,5 +1,5 @@
 google.com, pub-9391699491612721, DIRECT, f08c47fec0942fa0
-facebook.com, 644789777934417, DIRECT, c3e20eee3f780d68
+facebook.com, 3851390591677371, DIRECT, c3e20eee3f780d68
 //applovin
 applovin.com, a11046adbb2aba14722173c45b5896bc, DIRECT
 bidease.com, bidease_seller_26, RESELLER
